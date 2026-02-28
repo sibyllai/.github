@@ -14,7 +14,7 @@ Not because we have the answer, but because we believe the question itself is sa
 
 **Σίβυλλαι · sibyllae · sibyllai .** The Sibyls — oracular figures of antiquity who sat at the threshold between what was known and what was coming, and spoke plainly about both. They served no king. They served clarity.
 
-![__doh_httpss mj runbQ4iZ_CPoHc_Ancient_Greek_temple_Half_in_rui_b909830c-23ce-460b-8a82-c487fd281608_1](https://github.com/user-attachments/assets/c32465c2-41d2-4232-918c-af30c948fef5)
+![sibyllai_temple](https://github.com/user-attachments/assets/1c605264-477d-482f-a2b9-c570f5644764)
 
 Sibyllai builds practical tools for teams that use AI to write software and need to remain accountable for what they produce. 
 
